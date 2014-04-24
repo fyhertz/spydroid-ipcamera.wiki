@@ -1,8 +1,4 @@
-# Introduction
-
-**Here are some advanced examples of use of the built-in RTSP and HTTP servers of Spydroid.**
-
-# Examples of use
+**Here are some advanced examples of what you can do with the built-in RTSP and HTTP servers of Spydroid.**
 
 ## RTSP Server
 
@@ -60,7 +56,7 @@ vlc "http://xxx.xxx.xxx.xxx:8080/spydroid.sdp"
 curl "http://xxx.xxx.xxx.xxx:8080/spydroid.sdp?stop"
 ```
 
-**You can start up to two streams with the HTTP server** You can specify a stream id to distinguish the streams. 
+**You can start up to two streams with the HTTP server.** You can specify a stream id to distinguish the streams. 
 For example:
 ```sh
 vlc "http://xxx.xxx.xxx.xxx:8080/spydroid.sdp?id=0&h264&flash=on"
