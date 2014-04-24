@@ -7,7 +7,7 @@ Since v3.2, you can pass sophisticated URIs to the RTSP server to remotly config
 **Enable video streaming & with H.264 and turn flash on !** (H.264 is a standard for video compression)
 ```sh
 vlc "rtsp://xxx.xxx.xxx.xxx:8086?h264&flash=on"
-```sh
+```
 
 **Enable video streaming of the front facing camera !**
 ```sh
@@ -37,7 +37,7 @@ vlc "rtsp://xxx.xxx.xxx.xxx:8086?h264=200-20-320-240"
 **Enable aac streaming (introduced in v3.3): this is very experimental and it requieres ICS**
 ```sh
 vlc "rtsp://xxx.xxx.xxx.xxx:8086?aac"
-```sh
+```
 
 **You can of course still use the following basic URI.** Spydroid will then use a default configuration, that you can modify in the option menu !
 ```sh
