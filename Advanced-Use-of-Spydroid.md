@@ -64,6 +64,7 @@ vlc "http://xxx.xxx.xxx.xxx:8080/spydroid.sdp?id=0&h264&flash=on"
 ```sh
 vlc "http://xxx.xxx.xxx.xxx:8080/spydroid.sdp?id=1&amr"
 ```
+
 ```sh
 curl "http://xxx.xxx.xxx.xxx:8080/spydroid.sdp?id=1&stop"
 ```
