@@ -31,7 +31,7 @@ vlc "rtsp://xxx.xxx.xxx.xxx:8086?h264=500-20"
 
 **Enable video streaming and set bitrate to 500kb/s / framerate to 20fps / resolution to 320x240px**
 ```sh
-vlc "rtsp://xxx.xxx.xxx.xxx:8086?h264=200-20-320-240"
+vlc "rtsp://xxx.xxx.xxx.xxx:8086?h264=500-20-320-240"
 ```
 
 **Enable aac streaming (introduced in v3.3): this is very experimental and it requieres ICS**
